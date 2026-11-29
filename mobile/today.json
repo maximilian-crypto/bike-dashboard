@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:12:39+00:00",
+  "generated_at": "2026-11-29T13:17:01+00:00",
   "date": "2026-11-29",
   "recommendation": {
     "kind": "REST",
@@ -59,11 +59,11 @@
     }
   },
   "weather": {
-    "temp_c": 1.0,
-    "wind_kmh": 13.9,
-    "wind_deg": 155,
+    "temp_c": 1.1,
+    "wind_kmh": 13.4,
+    "wind_deg": 156,
     "wind_dir": "SO",
-    "gust_kmh": 26.6,
+    "gust_kmh": 27.0,
     "code": 3,
     "desc": "bedeckt"
   },
@@ -182,13 +182,13 @@
   },
   "fuel_short": null,
   "zwift": {
-    "status": "deleted",
-    "name": "Bikedash 29-11 Grundlage Z2 66min",
-    "event_id": 161812685,
-    "detail": "Ruhetag – Workout entfernt",
+    "status": "skipped",
+    "name": null,
+    "event_id": null,
+    "detail": "Ruhetag",
     "date": "2026-11-29",
-    "at": "2026-11-29T13:12:38+00:00",
-    "short_status": "deleted",
-    "short_name": "Bikedash 29-11 Kurz Grundlage Z2 30min"
+    "at": "2026-11-29T13:17:00+00:00",
+    "short_status": "skipped",
+    "short_name": null
   }
 }
