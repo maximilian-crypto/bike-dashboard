@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:17:01+00:00",
+  "generated_at": "2026-11-29T22:39:59+00:00",
   "date": "2026-11-29",
   "recommendation": {
     "kind": "REST",
@@ -59,13 +59,13 @@
     }
   },
   "weather": {
-    "temp_c": 1.1,
-    "wind_kmh": 13.4,
-    "wind_deg": 156,
-    "wind_dir": "SO",
-    "gust_kmh": 27.0,
-    "code": 3,
-    "desc": "bedeckt"
+    "temp_c": 1.0,
+    "wind_kmh": 11.0,
+    "wind_deg": 191,
+    "wind_dir": "S",
+    "gust_kmh": 23.0,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -187,7 +187,7 @@
     "event_id": null,
     "detail": "Ruhetag",
     "date": "2026-11-29",
-    "at": "2026-11-29T13:17:00+00:00",
+    "at": "2026-11-29T22:39:59+00:00",
     "short_status": "skipped",
     "short_name": null
   }
