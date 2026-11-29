@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:13:49+00:00",
+  "generated_at": "2026-11-29T09:03:28+00:00",
   "date": "2026-11-29",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -113,11 +113,11 @@
     }
   },
   "weather": {
-    "temp_c": -0.8,
-    "wind_kmh": 17.9,
-    "wind_deg": 140,
+    "temp_c": -0.9,
+    "wind_kmh": 15.9,
+    "wind_deg": 141,
     "wind_dir": "SO",
-    "gust_kmh": 35.3,
+    "gust_kmh": 30.2,
     "code": 3,
     "desc": "bedeckt"
   },
@@ -368,13 +368,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 29-11 Grundlage Z2 66min",
     "event_id": 161812685,
     "detail": null,
     "date": "2026-11-29",
-    "at": "2026-11-29T01:13:48+00:00",
-    "short_status": "sent",
+    "at": "2026-11-29T09:03:27+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 29-11 Kurz Grundlage Z2 30min"
   }
 }
