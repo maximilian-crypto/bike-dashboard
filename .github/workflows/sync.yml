@@ -20,6 +20,7 @@ concurrency:
 
 permissions:
   contents: write   # damit der Job das aktualisierte mobile/today.json committen darf
+  actions: write    # damit der Nachtlauf den Morgenlauf anstoßen darf (workflow_dispatch)
 
 jobs:
   sync:
@@ -53,6 +54,7 @@ jobs:
       ORS_API_KEY: ${{ secrets.ORS_API_KEY }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
+      GH_TOKEN: ${{ github.token }}   # nur für „Morgenlauf anstoßen“ (gh workflow run)
     steps:
       - uses: actions/checkout@v4
 
@@ -105,3 +107,18 @@ jobs:
             done
             exit 1
           fi
+
+      - name: Nachtlauf → Morgenlauf übergeben (nur nachts)
+        # GitHub verwirft die Zeitplan-Slots des Morgenfensters oft komplett
+        # (23.–27.11.2026: an keinem Werktag kam einer an, der Report ging
+        # erst ~15:45 raus). Der Nachtlauf (00–03 UTC) kommt dagegen
+        # zuverlässig: er schläft bis 05:00 deutscher Zeit und stößt dann per
+        # workflow_dispatch einen frischen Lauf an — den verwirft GitHub nicht.
+        # Tagsüber und abends beendet sich der Schritt sofort.
+        id: handoff
+        if: ${{ !cancelled() }}
+        run: python send_report.py --handoff
+
+      - name: Morgenlauf anstoßen
+        if: ${{ !cancelled() && steps.handoff.outputs.dispatch == 'true' }}
+        run: gh workflow run sync.yml --ref main

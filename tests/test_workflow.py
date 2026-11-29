@@ -36,10 +36,19 @@ def test_every_setting_reaches_the_job():
 
 
 def test_job_env_reads_matching_secret():
-    for name in _job_env(_text()):
+    for name in _job_env(_text()) - {"GH_TOKEN"}:   # GH_TOKEN = github.token
         assert re.search(rf"^      {name}: \${{{{ secrets\.{name} }}}}", _text(), flags=re.M), name
 
 
 def test_no_step_has_its_own_env_list():
     # Eigene Listen je Schritt laufen auseinander — genau das war der Fehler.
     assert not re.search(r"^        env:", _text(), flags=re.M)
+
+
+def test_night_run_can_dispatch_morning_run():
+    text = _text()
+    assert "actions: write" in text
+    assert "GH_TOKEN: ${{ github.token }}" in text
+    assert "send_report.py --handoff" in text
+    assert "gh workflow run sync.yml" in text
+    assert "workflow_dispatch" in text

@@ -9,6 +9,9 @@ Benutzung:
     python send_report.py --if-due --wait  # wie --if-due, aber wartet der Report
                                      # noch auf die Recovery, fasst derselbe Lauf
                                      # alle 10 min nach (bis zur Frist 10:00)
+    python send_report.py --handoff  # Nachtlauf: bis 05:00 schlafen, dann
+                                     # dispatch=true nach $GITHUB_OUTPUT schreiben
+                                     # (der Workflow stößt damit einen Morgenlauf an)
     python send_report.py --weekly-if-due  # Wochenrückblick, wenn fällig
                                      # (So ab 18 Uhr, Mo bis 12 Uhr nachholen)
     python send_report.py --weekly   # Wochenrückblick der laufenden Woche zeigen
@@ -17,7 +20,9 @@ Benutzung:
 
 from __future__ import annotations
 
+import os
 import sys
+import time
 
 import datetime as dt
 
@@ -35,7 +40,26 @@ def _refresh(cfg) -> None:
     build_today.build()
 
 
+def _handoff() -> int:
+    """Nachtlauf → Morgenlauf (siehe ``report.handoff_wait_s``)."""
+    now = dt.datetime.now(dt.timezone.utc)
+    wait = report.handoff_wait_s(now, report.last_sent())
+    if wait is None:
+        print("Übergabe: nicht nötig (schon Morgen, zu früh am Abend oder bereits gesendet).")
+        return 0
+    print(f"Übergabe: schlafe {wait // 60} min bis {report.WAIT_FROM:%H:%M}, "
+          "dann wird ein Morgenlauf angestoßen.", flush=True)
+    time.sleep(wait)
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as fh:
+            fh.write("dispatch=true\n")
+    return 0
+
+
 def main() -> int:
+    if "--handoff" in sys.argv:
+        return _handoff()
     try:
         cfg = config.load_config()
     except config.ConfigError as exc:

@@ -252,3 +252,32 @@ def test_send_waiting_does_not_idle_through_the_night(monkeypatch):
     status, _ = report.send_waiting({}, lambda: None, now_fn=now_fn,
                                     sleep_fn=lambda s: slept.append(s))
     assert status == "waiting" and slept == []
+
+
+# --- Übergabe Nachtlauf → Morgenlauf -----------------------------------------
+
+def _utc(y, m, d, hh, mm):
+    return dt.datetime(y, m, d, hh, mm, tzinfo=dt.timezone.utc)
+
+
+def test_handoff_night_run_sleeps_until_wait_from():
+    # 01:13 UTC im Winter = 02:13 deutscher Zeit → bis 05:00 sind es 167 min.
+    wait = report.handoff_wait_s(_utc(2026, 11, 24, 1, 13), dt.date(2026, 11, 23))
+    assert wait == 167 * 60
+
+
+def test_handoff_not_in_the_morning_or_evening():
+    assert report.handoff_wait_s(_utc(2026, 11, 24, 6, 30), None) is None     # 07:30 DE
+    assert report.handoff_wait_s(_utc(2026, 11, 24, 21, 37), None) is None    # 22:37 DE
+
+
+def test_handoff_not_when_already_sent_today():
+    assert report.handoff_wait_s(_utc(2026, 11, 24, 1, 13), dt.date(2026, 11, 24)) is None
+
+
+def test_handoff_never_longer_than_job_allows():
+    # 23:05 UTC = 00:05 DE → 4 h 55 min: gerade noch erlaubt
+    assert report.handoff_wait_s(_utc(2026, 11, 23, 23, 5), None) == 295 * 60
+    # Sommerzeit: 22:30 UTC = 00:30 DE → 4,5 h, ok; Grenze bleibt HANDOFF_MAX_S
+    assert report.handoff_wait_s(_utc(2026, 6, 23, 22, 30), None) == 270 * 60
+    assert report.HANDOFF_MAX_S <= 5 * 3600

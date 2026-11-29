@@ -335,3 +335,33 @@ def send_waiting(cfg: dict[str, Any], refresh: Any, *,
             print(f"  Nachladen fehlgeschlagen: {exc}")
         status, why = send_if_due(cfg, now_fn())
     return status, why
+
+
+# ---------------------------------------------------------------------------
+# Übergabe vom Nachtlauf an einen Morgenlauf
+# ---------------------------------------------------------------------------
+
+# Länger darf ein Nachtlauf nicht schlafen: Job-Timeout 330 min, Sync und
+# Tagesplan davor brauchen ein paar Minuten.
+HANDOFF_MAX_S = 5 * 3600
+
+
+def handoff_wait_s(now: dt.datetime, sent: dt.date | None) -> int | None:
+    """Sekunden, die ein Nachtlauf bis ``WAIT_FROM`` schlafen soll, bevor er
+    einen frischen Lauf fürs Morgenfenster anstößt — oder ``None``.
+
+    Hintergrund (Befund KW 48, 23.–27.11.2026): GitHub hat an fünf von sieben
+    Tagen **jeden** Slot des Morgenfensters verworfen. Es kamen nur die Läufe
+    um ~01:00 und ~14:00 UTC an, der Morgen-Report ging deshalb erst gegen
+    15:45 deutscher Zeit raus. Läufe per ``workflow_dispatch`` verwirft GitHub
+    nicht — also schläft der (zuverlässige) Nachtlauf bis 05:00 und stößt dann
+    selbst einen neuen Lauf an, der wie gewohnt nachfasst (``send_waiting``).
+    """
+    now_local = now.astimezone(TZ)
+    if now_local.time() >= WAIT_FROM:
+        return None                          # schon im Morgenfenster
+    if sent == now_local.date():
+        return None                          # heute schon gesendet (Sonderfall)
+    target = dt.datetime.combine(now_local.date(), WAIT_FROM, tzinfo=TZ)
+    wait = int((target - now_local).total_seconds())
+    return wait if 0 < wait <= HANDOFF_MAX_S else None

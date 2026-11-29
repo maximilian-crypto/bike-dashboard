@@ -140,6 +140,13 @@ der Praxis kommt pro Morgen nur *ein* Lauf an (~06:35), der nächste erst gegen
 Tagesplan + Zwift neu bauen, erneut prüfen — bis gesendet oder Frist 10:00.
 Gewartet wird erst ab 05:00 (`WAIT_FROM`): der Nachtlauf (~00:30) lief sonst
 5 h im Leerlauf (Befund 25.10.).
+**Übergabe Nachtlauf → Morgenlauf (seit 2026-11-29):** In KW 48 kam an fünf
+von sieben Tagen **kein** Morgenslot an (nur ~01:00 und ~14:00 UTC), der Report
+ging erst ~15:45 raus. Jetzt schläft der Nachtlauf nach dem Commit bis 05:00
+(`send_report.py --handoff` → `report.handoff_wait_s`, höchstens 5 h) und stößt
+per `gh workflow run` einen frischen Lauf an — `workflow_dispatch` verwirft
+GitHub nicht. Braucht `permissions: actions: write` und `GH_TOKEN` im Job-Env.
+Der angestoßene Lauf startet nach 05:00 und übergibt deshalb nie erneut.
 Job-Timeout 330 min. Kostet nichts, das Repo ist öffentlich. Erste Zeile trägt die Entscheidung (Einheit,
 Dauer, Watt, Zwift bereit), Wetter nur an Fahrtagen. Kanal ntfy (Secret
 `NTFY_TOPIC`), optional `DASHBOARD_URL` als Klick-Ziel. Nutzerentscheid
@@ -303,7 +310,7 @@ Live-Ride-PWA mit BLE-Puls/-Kadenz und Karte.
 | 13 | **4×4-Intervalle & Intensität vom Wochenziel entkoppelt** — neuer Einheitentyp `VO2MAX`, Intensitätslücken-Regel, Wattdaten-basierte Erkennung harter Einheiten | `bikedash/recommend.py`, `bikedash/power.py`, `zwift.py`, `fuel.py`, `report.py` | Code fertig, Tests grün, Tab „Heute" + Zwift-Text geprüft |
 | 8 | **Morgen-Report ereignisgesteuert** — Push, sobald die heutige Whoop-Recovery da ist, spätestens 10:00; erste Zeile = Entscheidung | `bikedash/report.py`, `send_report.py --if-due`, `sync.yml` | Code fertig, Tests grün. **Offen: `NTFY_TOPIC` als Actions-Secret + ntfy-App abonnieren** |
 
-**Tests:** 242 grün (`python -m pytest -q`), inkl. Suites
+**Tests:** 247 grün (`python -m pytest -q`), inkl. Suites
 `tests/test_milestones.py`, `tests/test_maintenance.py`, `tests/test_dataprep.py`, `tests/test_season.py`, `tests/test_power.py`, `tests/test_zwift.py`, `tests/test_report.py`, `tests/test_fitness.py`, `tests/test_fuel.py`, `tests/test_guard.py` und `tests/test_weekly.py`.
 
 **Zwift-Zustellung verifiziert (2026-09-18, Lauf #346):** `today.json` meldet
