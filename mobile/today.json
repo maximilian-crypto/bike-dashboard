@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:12:33+00:00",
+  "generated_at": "2026-11-30T21:22:00+00:00",
   "date": "2026-11-30",
   "recommendation": {
     "kind": "RECOVERY",
@@ -113,13 +113,13 @@
     }
   },
   "weather": {
-    "temp_c": 3.7,
-    "wind_kmh": 13.0,
-    "wind_deg": 185,
+    "temp_c": 4.6,
+    "wind_kmh": 14.1,
+    "wind_deg": 195,
     "wind_dir": "S",
-    "gust_kmh": 26.6,
-    "code": 51,
-    "desc": "leichter Niesel"
+    "gust_kmh": 28.1,
+    "code": 3,
+    "desc": "bedeckt"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -352,7 +352,7 @@
     "event_id": 162405529,
     "detail": null,
     "date": "2026-11-30",
-    "at": "2026-11-30T15:12:32+00:00",
+    "at": "2026-11-30T21:22:00+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 30-11 Kurz Erholung Z1 20min"
   }
