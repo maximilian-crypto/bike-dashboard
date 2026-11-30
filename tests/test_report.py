@@ -266,9 +266,20 @@ def test_handoff_night_run_sleeps_until_wait_from():
     assert wait == 167 * 60
 
 
-def test_handoff_not_in_the_morning_or_evening():
+def test_handoff_not_during_the_day():
     assert report.handoff_wait_s(_utc(2026, 11, 24, 6, 30), None) is None     # 07:30 DE
-    assert report.handoff_wait_s(_utc(2026, 11, 24, 21, 37), None) is None    # 22:37 DE
+    assert report.handoff_wait_s(_utc(2026, 11, 24, 13, 0), None) is None     # 14:00 DE
+    assert report.handoff_wait_s(_utc(2026, 11, 24, 19, 30), None) is None    # 20:30 DE
+
+
+def test_handoff_late_evening_chains_in_hops():
+    # Befund 30.11.: letzter Lauf 22:39 UTC = 23:39 DE, danach keiner mehr.
+    # Bis 05:00 sind es 5 h 21 min → erster Sprung 5 h, der nächste Lauf
+    # (04:39 DE) springt die restlichen 21 min.
+    assert report.handoff_wait_s(_utc(2026, 11, 29, 22, 39), dt.date(2026, 11, 29)) == 5 * 3600
+    assert report.handoff_wait_s(_utc(2026, 11, 30, 3, 39), dt.date(2026, 11, 29)) == 21 * 60
+    # 21:37 UTC = 22:37 DE: ebenfalls erster Sprung 5 h
+    assert report.handoff_wait_s(_utc(2026, 11, 24, 21, 37), None) == 5 * 3600
 
 
 def test_handoff_not_when_already_sent_today():
@@ -276,8 +287,10 @@ def test_handoff_not_when_already_sent_today():
 
 
 def test_handoff_never_longer_than_job_allows():
-    # 23:05 UTC = 00:05 DE → 4 h 55 min: gerade noch erlaubt
+    # 23:05 UTC = 00:05 DE → 4 h 55 min
     assert report.handoff_wait_s(_utc(2026, 11, 23, 23, 5), None) == 295 * 60
+    # Abend vor einem schon gesendeten Morgen: nichts (Marker = Zieltag)
+    assert report.handoff_wait_s(_utc(2026, 11, 23, 21, 0), dt.date(2026, 11, 24)) is None
     # Sommerzeit: 22:30 UTC = 00:30 DE → 4,5 h, ok; Grenze bleibt HANDOFF_MAX_S
     assert report.handoff_wait_s(_utc(2026, 6, 23, 22, 30), None) == 270 * 60
     assert report.HANDOFF_MAX_S <= 5 * 3600

@@ -9,7 +9,7 @@ Benutzung:
     python send_report.py --if-due --wait  # wie --if-due, aber wartet der Report
                                      # noch auf die Recovery, fasst derselbe Lauf
                                      # alle 10 min nach (bis zur Frist 10:00)
-    python send_report.py --handoff  # Nachtlauf: bis 05:00 schlafen, dann
+    python send_report.py --handoff  # ab 21 Uhr: bis 05:00 schlafen (max. 5 h je Sprung), dann
                                      # dispatch=true nach $GITHUB_OUTPUT schreiben
                                      # (der Workflow stößt damit einen Morgenlauf an)
     python send_report.py --weekly-if-due  # Wochenrückblick, wenn fällig
@@ -45,10 +45,10 @@ def _handoff() -> int:
     now = dt.datetime.now(dt.timezone.utc)
     wait = report.handoff_wait_s(now, report.last_sent())
     if wait is None:
-        print("Übergabe: nicht nötig (schon Morgen, zu früh am Abend oder bereits gesendet).")
+        print("Übergabe: nicht nötig (tagsüber oder für den Morgen schon gesendet).")
         return 0
-    print(f"Übergabe: schlafe {wait // 60} min bis {report.WAIT_FROM:%H:%M}, "
-          "dann wird ein Morgenlauf angestoßen.", flush=True)
+    print(f"Übergabe: schlafe {wait // 60} min (Ziel {report.WAIT_FROM:%H:%M}), "
+          "dann wird der nächste Lauf angestoßen.", flush=True)
     time.sleep(wait)
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
