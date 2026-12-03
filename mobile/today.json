@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T13:50:50+00:00",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T03:40:22+00:00",
+  "date": "2026-12-03",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
-    "readiness_band": "green",
-    "recovery_score": 98.0,
+    "readiness_band": "unknown",
+    "recovery_score": null,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,15 +88,13 @@
       1
     ],
     "rationale": [
-      "Whoop-Recovery heute: 98 %.",
+      "Keine aktuelle Whoop-Recovery — neutrale Annahme.",
       "Diese Woche bisher 0 / Ziel 77 Last (0 %, ≈ 1.3 h).",
       "Planwoche 12, Phase „Grundlage“ — noch 12 Wochen bis zum Saisonstart.",
       "Entlastungswoche (jede 4.): Ziel auf 65% — Anpassung passiert in der Erholung.",
       "Form (TSB) aktuell +4.",
-      "Bestens erholt & harte Einheit frei: 4×4 min nahe Maximalpuls. Das Protokoll mit der besten Studienlage für Schlagvolumen und VO2max (Helgerud et al. 2007) — kurz, hart, wirksam.",
-      "Letzter harter Reiz vor 38 Tagen.",
-      "Willkommen zurück nach 8 Tagen Pause! Fahrt 2 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter.",
-      "Wiedereinstieg: 4×4-Intervalle (Z5) → Grundlagenausdauer (Z2)."
+      "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
+      "Willkommen zurück nach 8 Tagen Pause! Fahrt 2 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -116,10 +114,10 @@
   },
   "weather": {
     "temp_c": 6.7,
-    "wind_kmh": 16.5,
-    "wind_deg": 212,
-    "wind_dir": "SW",
-    "gust_kmh": 33.5,
+    "wind_kmh": 7.2,
+    "wind_deg": 357,
+    "wind_dir": "N",
+    "gust_kmh": 14.4,
     "code": 3,
     "desc": "bedeckt"
   },
@@ -153,12 +151,12 @@
       "reg": {
         "label": "Regeneration",
         "score": 75.1,
-        "n": 39
+        "n": 38
       },
       "kon": {
         "label": "Konsistenz",
         "score": 61.8,
-        "n": 22
+        "n": 20
       }
     },
     "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-2,8 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
@@ -370,13 +368,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 02-12 Grundlage Z2 66min",
-    "event_id": 163316165,
+    "status": "sent",
+    "name": "Bikedash 03-12 Grundlage Z2 66min",
+    "event_id": 163698540,
     "detail": null,
-    "date": "2026-12-02",
-    "at": "2026-12-02T13:50:49+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 02-12 Kurz Grundlage Z2 30min"
+    "date": "2026-12-03",
+    "at": "2026-12-03T03:40:21+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 03-12 Kurz Grundlage Z2 30min"
   }
 }
