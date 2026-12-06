@@ -142,13 +142,14 @@ Gewartet wird erst ab 05:00 (`WAIT_FROM`): der Nachtlauf (~00:30) lief sonst
 5 h im Leerlauf (Befund 25.10.).
 **Übergabe Nachtlauf → Morgenlauf (seit 2026-11-29):** In KW 48 kam an fünf
 von sieben Tagen **kein** Morgenslot an (nur ~01:00 und ~14:00 UTC), der Report
-ging erst ~15:45 raus. Jetzt schläft jeder Lauf zwischen 21:00 und 05:00
+ging erst ~15:45 raus. Jetzt schläft jeder Lauf zwischen 18:00 und 05:00
 (`HANDOFF_FROM`) nach dem Commit bis 05:00 (`send_report.py --handoff` →
 `report.handoff_wait_s`, höchstens 5 h je Sprung) und stößt per
 `gh workflow run` einen frischen Lauf an — `workflow_dispatch` verwirft GitHub
 nicht. Kommt der vor 05:00 an, springt er weiter (Kette); danach normales
 Nachfassen. Erste Fassung übergab nur nach Mitternacht — am 30.11. kam der
-letzte Lauf um 23:39, dann keiner mehr. Braucht `permissions: actions: write`
+letzte Lauf um 23:39, dann keiner mehr; zweite ab 21:00 — am 04.12. kam
+zwischen 21 und 05 Uhr gar kein Lauf. Braucht `permissions: actions: write`
 und `GH_TOKEN` im Job-Env.
 Job-Timeout 330 min. Kostet nichts, das Repo ist öffentlich. Erste Zeile trägt die Entscheidung (Einheit,
 Dauer, Watt, Zwift bereit), Wetter nur an Fahrtagen. Kanal ntfy (Secret

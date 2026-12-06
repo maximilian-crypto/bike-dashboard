@@ -108,10 +108,10 @@ jobs:
             exit 1
           fi
 
-      - name: Nachtlauf → Morgenlauf übergeben (nur 21–05 Uhr)
+      - name: Nachtlauf → Morgenlauf übergeben (nur 18–05 Uhr)
         # GitHub verwirft die Zeitplan-Slots des Morgenfensters oft komplett
         # (23.–27.11.2026: an keinem Werktag kam einer an, der Report ging
-        # erst ~15:45 raus). Ein Lauf ab 21 Uhr deutscher Zeit schläft bis
+        # erst ~15:45 raus). Ein Lauf ab 18 Uhr deutscher Zeit schläft bis
         # 05:00 (höchstens 5 h je Sprung) und stößt dann per workflow_dispatch
         # einen frischen Lauf an — den verwirft GitHub nicht. Ist es dann noch
         # vor 05:00, springt der nächste weiter. Tagsüber endet der Schritt sofort.

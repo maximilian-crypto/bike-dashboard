@@ -345,7 +345,10 @@ def send_waiting(cfg: dict[str, Any], refresh: Any, *,
 # Tagesplan davor brauchen ein paar Minuten. Reicht ein Sprung nicht bis
 # WAIT_FROM, stößt der angestoßene Lauf den nächsten an (Kette).
 HANDOFF_MAX_S = 5 * 3600
-HANDOFF_FROM = dt.time(21, 0)   # ab hier übernimmt der Abend-/Nachtlauf
+HANDOFF_FROM = dt.time(18, 0)   # ab hier übernimmt der Abend-/Nachtlauf
+# 21:00 war zu spät: in der Nacht zum 04.12.2026 kam zwischen 21 und 05 Uhr
+# kein Lauf an (nur 19:05) — die Kette hielt bloß, weil zufällig ein
+# Morgenslot durchkam. Die Läufe gegen 18–19 Uhr kommen dagegen zuverlässig.
 
 
 def handoff_wait_s(now: dt.datetime, sent: dt.date | None) -> int | None:
@@ -361,7 +364,8 @@ def handoff_wait_s(now: dt.datetime, sent: dt.date | None) -> int | None:
     danach fasst er wie gewohnt nach (``send_waiting``).
 
     Erste Fassung (29.11.) übergab nur nach Mitternacht; in der Nacht zum
-    30.11. kam der letzte Lauf um 23:39 an, danach keiner mehr.
+    30.11. kam der letzte Lauf um 23:39 an, danach keiner mehr. Zweite
+    Fassung ab 21:00; seit 06.12. ab 18:00 (siehe ``HANDOFF_FROM``).
     """
     now_local = now.astimezone(TZ)
     t = now_local.time()

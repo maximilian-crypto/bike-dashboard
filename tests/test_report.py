@@ -269,7 +269,12 @@ def test_handoff_night_run_sleeps_until_wait_from():
 def test_handoff_not_during_the_day():
     assert report.handoff_wait_s(_utc(2026, 11, 24, 6, 30), None) is None     # 07:30 DE
     assert report.handoff_wait_s(_utc(2026, 11, 24, 13, 0), None) is None     # 14:00 DE
-    assert report.handoff_wait_s(_utc(2026, 11, 24, 19, 30), None) is None    # 20:30 DE
+    assert report.handoff_wait_s(_utc(2026, 11, 24, 16, 30), None) is None    # 17:30 DE
+
+
+def test_handoff_starts_with_early_evening_run():
+    # Befund 04.12.: letzter Lauf 18:05 UTC = 19:05 DE, danach keiner bis morgens.
+    assert report.handoff_wait_s(_utc(2026, 12, 3, 18, 5), dt.date(2026, 12, 3)) == 5 * 3600
 
 
 def test_handoff_late_evening_chains_in_hops():
