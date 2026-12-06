@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T01:40:28+00:00",
+  "generated_at": "2026-12-06T06:14:10+00:00",
   "date": "2026-12-06",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
-    "readiness_band": "unknown",
-    "recovery_score": null,
+    "readiness_band": "green",
+    "recovery_score": 68.0,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,12 +88,12 @@
       1
     ],
     "rationale": [
-      "Keine aktuelle Whoop-Recovery — neutrale Annahme.",
+      "Whoop-Recovery heute: 68 %.",
       "Diese Woche bisher 0 / Ziel 77 Last (0 %, ≈ 1.3 h).",
       "Planwoche 12, Phase „Grundlage“ — noch 12 Wochen bis zum Saisonstart.",
       "Entlastungswoche (jede 4.): Ziel auf 65% — Anpassung passiert in der Erholung.",
       "Form (TSB) aktuell +4.",
-      "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
+      "Gut erholt: solide Grundlage (Z2) baut die aerobe Basis.",
       "Willkommen zurück nach 8 Tagen Pause! Fahrt 2 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
@@ -113,13 +113,13 @@
     }
   },
   "weather": {
-    "temp_c": -2.1,
-    "wind_kmh": 5.8,
-    "wind_deg": 240,
+    "temp_c": -1.4,
+    "wind_kmh": 5.9,
+    "wind_deg": 232,
     "wind_dir": "SW",
-    "gust_kmh": 12.2,
-    "code": 48,
-    "desc": "Reifnebel"
+    "gust_kmh": 12.6,
+    "code": 77,
+    "desc": "Schneegriesel"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -132,10 +132,10 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 65.9,
+    "score": 65.8,
     "tier": "Im Aufbau",
-    "delta_30": -5.1,
-    "delta_90": -2.9,
+    "delta_30": -5.2,
+    "delta_90": -3.0,
     "best": 79.2,
     "subscores": {
       "cap": {
@@ -150,8 +150,8 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 74.4,
-        "n": 37
+        "score": 74.0,
+        "n": 38
       },
       "kon": {
         "label": "Konsistenz",
@@ -368,13 +368,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 06-12 Grundlage Z2 66min",
     "event_id": 164753955,
     "detail": null,
     "date": "2026-12-06",
-    "at": "2026-12-06T01:40:27+00:00",
-    "short_status": "sent",
+    "at": "2026-12-06T06:14:09+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 06-12 Kurz Grundlage Z2 30min"
   }
 }
