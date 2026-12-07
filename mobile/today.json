@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:47:54+00:00",
+  "generated_at": "2026-12-07T05:32:46+00:00",
   "date": "2026-12-07",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -105,7 +105,7 @@
   },
   "zones": {
     "max_hr": 197,
-    "rest_hr": 67,
+    "rest_hr": 68,
     "lthr": null,
     "ftp": 170,
     "target_zone": 2,
@@ -115,13 +115,13 @@
     }
   },
   "weather": {
-    "temp_c": 1.3,
-    "wind_kmh": 4.3,
-    "wind_deg": 204,
-    "wind_dir": "SW",
-    "gust_kmh": 8.6,
-    "code": 51,
-    "desc": "leichter Niesel"
+    "temp_c": 1.1,
+    "wind_kmh": 7.2,
+    "wind_deg": 198,
+    "wind_dir": "S",
+    "gust_kmh": 14.0,
+    "code": 3,
+    "desc": "bedeckt"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -134,11 +134,11 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 63.1,
+    "score": 63.2,
     "tier": "Im Aufbau",
-    "delta_30": -7.9,
-    "delta_90": -5.7,
-    "best": 79.2,
+    "delta_30": -7.8,
+    "delta_90": -6.0,
+    "best": 79.3,
     "subscores": {
       "cap": {
         "label": "Kapazität",
@@ -152,8 +152,8 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 73.6,
-        "n": 37
+        "score": 74.0,
+        "n": 38
       },
       "kon": {
         "label": "Konsistenz",
@@ -370,13 +370,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 07-12 Grundlage Z2 66min",
     "event_id": 165309409,
     "detail": null,
     "date": "2026-12-07",
-    "at": "2026-12-07T03:47:53+00:00",
-    "short_status": "sent",
+    "at": "2026-12-07T05:32:45+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 07-12 Kurz Grundlage Z2 30min"
   }
 }
