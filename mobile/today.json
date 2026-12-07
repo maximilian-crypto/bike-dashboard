@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T22:46:33+00:00",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07T03:47:54+00:00",
+  "date": "2026-12-07",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
@@ -24,7 +24,7 @@
     ],
     "target_distance_km": 21.8,
     "week_hours": 0.0,
-    "target_hours": 1.3,
+    "target_hours": 1.5,
     "tsb": 4.5,
     "power_low": 95,
     "power_high": 128,
@@ -84,18 +84,18 @@
       }
     ],
     "comeback": [
-      8,
-      1
+      7,
+      0
     ],
     "rationale": [
       "Whoop-Recovery heute: 81 %.",
-      "Diese Woche bisher 0 / Ziel 77 Last (0 %, ≈ 1.3 h).",
-      "Planwoche 12, Phase „Grundlage“ — noch 12 Wochen bis zum Saisonstart.",
-      "Entlastungswoche (jede 4.): Ziel auf 65% — Anpassung passiert in der Erholung.",
+      "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
+      "Planwoche 13, Phase „Grundlage“ — noch 12 Wochen bis zum Saisonstart.",
+      "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
       "Form (TSB) aktuell +4.",
       "Bestens erholt & harte Einheit frei: 4×4 min nahe Maximalpuls. Das Protokoll mit der besten Studienlage für Schlagvolumen und VO2max (Helgerud et al. 2007) — kurz, hart, wirksam.",
-      "Letzter harter Reiz vor 42 Tagen.",
-      "Willkommen zurück nach 8 Tagen Pause! Fahrt 2 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter.",
+      "Letzter harter Reiz vor 43 Tagen.",
+      "Willkommen zurück nach 7 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter.",
       "Wiedereinstieg: 4×4-Intervalle (Z5) → Grundlagenausdauer (Z2)."
     ],
     "guard_level": "ok",
@@ -115,13 +115,13 @@
     }
   },
   "weather": {
-    "temp_c": 1.9,
-    "wind_kmh": 3.1,
-    "wind_deg": 225,
+    "temp_c": 1.3,
+    "wind_kmh": 4.3,
+    "wind_deg": 204,
     "wind_dir": "SW",
-    "gust_kmh": 6.5,
-    "code": 45,
-    "desc": "Nebel"
+    "gust_kmh": 8.6,
+    "code": 51,
+    "desc": "leichter Niesel"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -134,16 +134,16 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 65.8,
+    "score": 63.1,
     "tier": "Im Aufbau",
-    "delta_30": -5.2,
-    "delta_90": -3.0,
+    "delta_30": -7.9,
+    "delta_90": -5.7,
     "best": 79.2,
     "subscores": {
       "cap": {
         "label": "Kapazität",
-        "score": 37.1,
-        "n": 7
+        "score": 32.3,
+        "n": 6
       },
       "dur": {
         "label": "Ermüdungsresistenz",
@@ -152,13 +152,13 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 74.0,
-        "n": 38
+        "score": 73.6,
+        "n": 37
       },
       "kon": {
         "label": "Konsistenz",
-        "score": 61.8,
-        "n": 18
+        "score": 55.1,
+        "n": 17
       }
     },
     "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-3,5 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
@@ -370,13 +370,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 06-12 Grundlage Z2 66min",
-    "event_id": 164753955,
+    "status": "sent",
+    "name": "Bikedash 07-12 Grundlage Z2 66min",
+    "event_id": 165309409,
     "detail": null,
-    "date": "2026-12-06",
-    "at": "2026-12-06T22:46:32+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 06-12 Kurz Grundlage Z2 30min"
+    "date": "2026-12-07",
+    "at": "2026-12-07T03:47:53+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 07-12 Kurz Grundlage Z2 30min"
   }
 }
