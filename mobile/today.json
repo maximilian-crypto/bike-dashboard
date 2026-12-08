@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T02:50:11+00:00",
+  "generated_at": "2026-12-08T05:43:18+00:00",
   "date": "2026-12-08",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
-    "readiness_band": "unknown",
-    "recovery_score": null,
+    "readiness_band": "green",
+    "recovery_score": 71.0,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,13 +88,15 @@
       0
     ],
     "rationale": [
-      "Keine aktuelle Whoop-Recovery — neutrale Annahme.",
+      "Whoop-Recovery heute: 71 %.",
       "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
       "Planwoche 13, Phase „Aufbau“ — noch 11 Wochen bis zum Saisonstart.",
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
       "Form (TSB) aktuell +4.",
-      "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 8 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Bestens erholt & harte Einheit frei: 4×4 min nahe Maximalpuls. Das Protokoll mit der besten Studienlage für Schlagvolumen und VO2max (Helgerud et al. 2007) — kurz, hart, wirksam.",
+      "Letzter harter Reiz vor 44 Tagen.",
+      "Willkommen zurück nach 8 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter.",
+      "Wiedereinstieg: 4×4-Intervalle (Z5) → Grundlagenausdauer (Z2)."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -113,11 +115,11 @@
     }
   },
   "weather": {
-    "temp_c": 7.5,
-    "wind_kmh": 20.6,
-    "wind_deg": 265,
+    "temp_c": 7.7,
+    "wind_kmh": 20.9,
+    "wind_deg": 272,
     "wind_dir": "W",
-    "gust_kmh": 41.0,
+    "gust_kmh": 39.6,
     "code": 61,
     "desc": "leichter Regen"
   },
@@ -132,10 +134,10 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 62.7,
+    "score": 62.4,
     "tier": "Im Aufbau",
-    "delta_30": -8.3,
-    "delta_90": -6.5,
+    "delta_30": -8.6,
+    "delta_90": -6.8,
     "best": 79.3,
     "subscores": {
       "cap": {
@@ -150,8 +152,8 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 73.6,
-        "n": 37
+        "score": 72.2,
+        "n": 38
       },
       "kon": {
         "label": "Konsistenz",
@@ -368,13 +370,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 08-12 Grundlage Z2 66min",
     "event_id": 165820081,
     "detail": null,
     "date": "2026-12-08",
-    "at": "2026-12-08T02:50:10+00:00",
-    "short_status": "sent",
+    "at": "2026-12-08T05:43:17+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 08-12 Kurz Grundlage Z2 30min"
   }
 }
