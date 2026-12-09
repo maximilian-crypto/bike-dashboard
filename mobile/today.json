@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T05:43:40+00:00",
+  "generated_at": "2026-12-09T11:11:21+00:00",
   "date": "2026-12-09",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
     "readiness_band": "green",
-    "recovery_score": 67.0,
+    "recovery_score": 68.0,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,7 +88,7 @@
       0
     ],
     "rationale": [
-      "Whoop-Recovery heute: 67 %.",
+      "Whoop-Recovery heute: 68 %.",
       "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
       "Planwoche 13, Phase „Aufbau“ — noch 11 Wochen bis zum Saisonstart.",
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
@@ -113,11 +113,11 @@
     }
   },
   "weather": {
-    "temp_c": 5.2,
-    "wind_kmh": 16.8,
-    "wind_deg": 215,
-    "wind_dir": "SW",
-    "gust_kmh": 36.0,
+    "temp_c": 7.0,
+    "wind_kmh": 17.1,
+    "wind_deg": 262,
+    "wind_dir": "W",
+    "gust_kmh": 37.1,
     "code": 61,
     "desc": "leichter Regen"
   },
@@ -373,7 +373,7 @@
     "event_id": 166232227,
     "detail": null,
     "date": "2026-12-09",
-    "at": "2026-12-09T05:43:39+00:00",
+    "at": "2026-12-09T11:11:20+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 09-12 Kurz Grundlage Z2 30min"
   }
