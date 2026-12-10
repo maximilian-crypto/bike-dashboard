@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T05:42:51+00:00",
+  "generated_at": "2026-12-10T19:30:24+00:00",
   "date": "2026-12-10",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
     "readiness_band": "green",
-    "recovery_score": 69.0,
+    "recovery_score": 76.0,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,13 +88,15 @@
       0
     ],
     "rationale": [
-      "Whoop-Recovery heute: 69 %.",
+      "Whoop-Recovery heute: 76 %.",
       "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
       "Planwoche 13, Phase „Aufbau“ — noch 11 Wochen bis zum Saisonstart.",
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
       "Form (TSB) aktuell +4.",
-      "Gut erholt: solide Grundlage (Z2) baut die aerobe Basis.",
-      "Willkommen zurück nach 10 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Bestens erholt & harte Einheit frei: 4×4 min nahe Maximalpuls. Das Protokoll mit der besten Studienlage für Schlagvolumen und VO2max (Helgerud et al. 2007) — kurz, hart, wirksam.",
+      "Letzter harter Reiz vor 46 Tagen.",
+      "Willkommen zurück nach 10 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter.",
+      "Wiedereinstieg: 4×4-Intervalle (Z5) → Grundlagenausdauer (Z2)."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -113,13 +115,13 @@
     }
   },
   "weather": {
-    "temp_c": 7.1,
-    "wind_kmh": 18.9,
-    "wind_deg": 262,
-    "wind_dir": "W",
-    "gust_kmh": 36.4,
-    "code": 51,
-    "desc": "leichter Niesel"
+    "temp_c": 3.9,
+    "wind_kmh": 20.5,
+    "wind_deg": 345,
+    "wind_dir": "N",
+    "gust_kmh": 37.8,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -132,10 +134,10 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 62.0,
+    "score": 62.1,
     "tier": "Im Aufbau",
-    "delta_30": -9.2,
-    "delta_90": -7.2,
+    "delta_30": -9.1,
+    "delta_90": -7.1,
     "best": 79.3,
     "subscores": {
       "cap": {
@@ -150,7 +152,7 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 70.6,
+        "score": 70.8,
         "n": 38
       },
       "kon": {
@@ -373,7 +375,7 @@
     "event_id": 166703997,
     "detail": null,
     "date": "2026-12-10",
-    "at": "2026-12-10T05:42:51+00:00",
+    "at": "2026-12-10T19:30:23+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 10-12 Kurz Grundlage Z2 30min"
   }
