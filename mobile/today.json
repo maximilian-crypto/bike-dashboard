@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T01:43:50+00:00",
+  "generated_at": "2026-12-12T08:28:16+00:00",
   "date": "2026-12-12",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
-    "readiness_band": "unknown",
-    "recovery_score": null,
+    "readiness_band": "yellow",
+    "recovery_score": 56.0,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,13 +88,14 @@
       0
     ],
     "rationale": [
-      "Keine aktuelle Whoop-Recovery — neutrale Annahme.",
+      "Whoop-Recovery heute: 56 %.",
       "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
       "Planwoche 13, Phase „Aufbau“ — noch 11 Wochen bis zum Saisonstart.",
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
       "Form (TSB) aktuell +4.",
-      "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 12 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Erholung mittel, aber seit 48 Tagen kein harter Reiz — dosiertes Tempo (Z3), damit die Intensität nicht ganz einschläft.",
+      "Willkommen zurück nach 12 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter.",
+      "Wiedereinstieg: Tempo-Einheit (Z3) → Grundlagenausdauer (Z2)."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -113,13 +114,13 @@
     }
   },
   "weather": {
-    "temp_c": -0.9,
-    "wind_kmh": 7.6,
-    "wind_deg": 289,
-    "wind_dir": "W",
-    "gust_kmh": 14.8,
-    "code": 1,
-    "desc": "überwiegend klar"
+    "temp_c": 0.6,
+    "wind_kmh": 13.8,
+    "wind_deg": 223,
+    "wind_dir": "SW",
+    "gust_kmh": 26.3,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -151,7 +152,7 @@
       "reg": {
         "label": "Regeneration",
         "score": 70.6,
-        "n": 37
+        "n": 38
       },
       "kon": {
         "label": "Konsistenz",
@@ -368,13 +369,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 12-12 Grundlage Z2 66min",
     "event_id": 167488927,
     "detail": null,
     "date": "2026-12-12",
-    "at": "2026-12-12T01:43:49+00:00",
-    "short_status": "sent",
+    "at": "2026-12-12T08:28:15+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 12-12 Kurz Grundlage Z2 30min"
   }
 }
