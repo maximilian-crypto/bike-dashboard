@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:16:20+00:00",
+  "generated_at": "2026-12-13T13:18:07+00:00",
   "date": "2026-12-13",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -114,13 +114,13 @@
     }
   },
   "weather": {
-    "temp_c": 3.1,
-    "wind_kmh": 13.0,
-    "wind_deg": 194,
-    "wind_dir": "S",
-    "gust_kmh": 27.0,
-    "code": 80,
-    "desc": "Regenschauer"
+    "temp_c": 7.8,
+    "wind_kmh": 19.1,
+    "wind_deg": 272,
+    "wind_dir": "W",
+    "gust_kmh": 36.0,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -374,7 +374,7 @@
     "event_id": 167869038,
     "detail": null,
     "date": "2026-12-13",
-    "at": "2026-12-13T08:16:20+00:00",
+    "at": "2026-12-13T13:18:06+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 13-12 Kurz Grundlage Z2 30min"
   }
