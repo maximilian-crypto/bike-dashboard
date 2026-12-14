@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T00:00:20+00:00",
+  "generated_at": "2026-12-14T06:13:37+00:00",
   "date": "2026-12-14",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
     "readiness_band": "yellow",
-    "recovery_score": 51.0,
+    "recovery_score": 65.0,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,7 +88,7 @@
       0
     ],
     "rationale": [
-      "Whoop-Recovery heute: 51 %.",
+      "Whoop-Recovery heute: 65 %.",
       "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
       "Planwoche 14, Phase „Aufbau“ — noch 11 Wochen bis zum Saisonstart.",
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
@@ -114,13 +114,13 @@
     }
   },
   "weather": {
-    "temp_c": 1.4,
-    "wind_kmh": 1.1,
-    "wind_deg": 288,
-    "wind_dir": "W",
-    "gust_kmh": 9.4,
-    "code": 3,
-    "desc": "bedeckt"
+    "temp_c": 1.3,
+    "wind_kmh": 7.2,
+    "wind_deg": 162,
+    "wind_dir": "S",
+    "gust_kmh": 13.3,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -133,10 +133,10 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 61.2,
+    "score": 61.1,
     "tier": "Im Aufbau",
-    "delta_30": -10.0,
-    "delta_90": -8.5,
+    "delta_30": -10.1,
+    "delta_90": -8.6,
     "best": 79.3,
     "subscores": {
       "cap": {
@@ -151,8 +151,8 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 70.5,
-        "n": 37
+        "score": 70.3,
+        "n": 38
       },
       "kon": {
         "label": "Konsistenz",
@@ -369,13 +369,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 14-12 Grundlage Z2 66min",
     "event_id": 168392458,
     "detail": null,
     "date": "2026-12-14",
-    "at": "2026-12-14T00:00:19+00:00",
-    "short_status": "sent",
+    "at": "2026-12-14T06:13:37+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 14-12 Kurz Grundlage Z2 30min"
   }
 }
