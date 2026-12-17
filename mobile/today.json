@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T23:01:49+00:00",
+  "generated_at": "2026-12-17T07:06:04+00:00",
   "date": "2026-12-17",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
-    "readiness_band": "unknown",
-    "recovery_score": null,
+    "readiness_band": "yellow",
+    "recovery_score": 60.0,
     "zone_number": 2,
     "zone_label": "Z2 · Grundlage",
     "hr_low": 145,
@@ -88,13 +88,14 @@
       0
     ],
     "rationale": [
-      "Keine aktuelle Whoop-Recovery — neutrale Annahme.",
+      "Whoop-Recovery heute: 60 %.",
       "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
       "Planwoche 14, Phase „Aufbau“ — noch 10 Wochen bis zum Saisonstart.",
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
       "Form (TSB) aktuell +4.",
-      "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 17 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Erholung mittel, aber seit 53 Tagen kein harter Reiz — dosiertes Tempo (Z3), damit die Intensität nicht ganz einschläft.",
+      "Willkommen zurück nach 17 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter.",
+      "Wiedereinstieg: Tempo-Einheit (Z3) → Grundlagenausdauer (Z2)."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -113,13 +114,13 @@
     }
   },
   "weather": {
-    "temp_c": 7.2,
-    "wind_kmh": 17.4,
-    "wind_deg": 193,
-    "wind_dir": "S",
-    "gust_kmh": 33.1,
-    "code": 3,
-    "desc": "bedeckt"
+    "temp_c": 7.0,
+    "wind_kmh": 17.3,
+    "wind_deg": 211,
+    "wind_dir": "SW",
+    "gust_kmh": 34.6,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -132,10 +133,10 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 59.8,
+    "score": 59.6,
     "tier": "Im Aufbau",
-    "delta_30": -9.0,
-    "delta_90": -9.9,
+    "delta_30": -9.2,
+    "delta_90": -10.1,
     "best": 79.3,
     "subscores": {
       "cap": {
@@ -145,8 +146,8 @@
       },
       "dur": {
         "label": "Ermüdungsresistenz",
-        "score": 97.6,
-        "n": 14
+        "score": 97.1,
+        "n": 13
       },
       "reg": {
         "label": "Regeneration",
@@ -159,7 +160,7 @@
         "n": 14
       }
     },
-    "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-3,5 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
+    "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-2,8 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
   },
   "fuel": {
     "kind": "ENDURANCE",
@@ -368,13 +369,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 17-12 Grundlage Z2 66min",
     "event_id": 169860571,
     "detail": null,
     "date": "2026-12-17",
-    "at": "2026-12-16T23:01:47+00:00",
-    "short_status": "sent",
+    "at": "2026-12-17T07:06:03+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 17-12 Kurz Grundlage Z2 30min"
   }
 }
