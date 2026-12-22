@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:20:49+00:00",
+  "generated_at": "2026-12-22T11:28:31+00:00",
   "date": "2026-12-22",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -373,7 +373,7 @@
     "event_id": 172219183,
     "detail": null,
     "date": "2026-12-22",
-    "at": "2026-12-22T11:20:49+00:00",
+    "at": "2026-12-22T11:28:31+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 22-12 Kurz Grundlage Z2 30min"
   }
