@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T18:58:21+00:00",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-23T23:59:47+00:00",
+  "date": "2026-12-24",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
@@ -84,7 +84,7 @@
       }
     ],
     "comeback": [
-      23,
+      24,
       0
     ],
     "rationale": [
@@ -94,7 +94,7 @@
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
       "Form (TSB) aktuell +4.",
       "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 23 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Willkommen zurück nach 24 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -113,13 +113,13 @@
     }
   },
   "weather": {
-    "temp_c": 6.6,
-    "wind_kmh": 18.9,
-    "wind_deg": 211,
+    "temp_c": 8.6,
+    "wind_kmh": 22.5,
+    "wind_deg": 230,
     "wind_dir": "SW",
-    "gust_kmh": 40.0,
-    "code": 55,
-    "desc": "starker Niesel"
+    "gust_kmh": 50.8,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -368,13 +368,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 23-12 Grundlage Z2 66min",
-    "event_id": 172601121,
+    "status": "sent",
+    "name": "Bikedash 24-12 Grundlage Z2 66min",
+    "event_id": 172991368,
     "detail": null,
-    "date": "2026-12-23",
-    "at": "2026-12-23T18:58:21+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 23-12 Kurz Grundlage Z2 30min"
+    "date": "2026-12-24",
+    "at": "2026-12-23T23:59:44+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 24-12 Kurz Grundlage Z2 30min"
   }
 }
