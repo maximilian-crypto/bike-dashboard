@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:15:43+00:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T00:17:04+00:00",
+  "date": "2026-12-23",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
@@ -84,7 +84,7 @@
       }
     ],
     "comeback": [
-      22,
+      23,
       0
     ],
     "rationale": [
@@ -94,7 +94,7 @@
       "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
       "Form (TSB) aktuell +4.",
       "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 22 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Willkommen zurück nach 23 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -113,13 +113,13 @@
     }
   },
   "weather": {
-    "temp_c": 2.9,
-    "wind_kmh": 6.6,
-    "wind_deg": 139,
+    "temp_c": 3.2,
+    "wind_kmh": 6.2,
+    "wind_deg": 144,
     "wind_dir": "SO",
-    "gust_kmh": 14.0,
-    "code": 45,
-    "desc": "Nebel"
+    "gust_kmh": 12.6,
+    "code": 3,
+    "desc": "bedeckt"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -134,7 +134,7 @@
   "fitness": {
     "score": 58.0,
     "tier": "Im Aufbau",
-    "delta_30": -10.8,
+    "delta_30": -10.0,
     "delta_90": -10.7,
     "best": 79.3,
     "subscores": {
@@ -150,8 +150,8 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 70.6,
-        "n": 36
+        "score": 70.8,
+        "n": 34
       },
       "kon": {
         "label": "Konsistenz",
@@ -368,13 +368,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 22-12 Grundlage Z2 66min",
-    "event_id": 172219183,
+    "status": "sent",
+    "name": "Bikedash 23-12 Grundlage Z2 66min",
+    "event_id": 172601121,
     "detail": null,
-    "date": "2026-12-22",
-    "at": "2026-12-22T19:15:42+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 22-12 Kurz Grundlage Z2 30min"
+    "date": "2026-12-23",
+    "at": "2026-12-23T00:17:02+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 23-12 Kurz Grundlage Z2 30min"
   }
 }
