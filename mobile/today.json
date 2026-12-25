@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:43:36+00:00",
+  "generated_at": "2026-12-25T09:08:05+00:00",
   "date": "2026-12-25",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -112,7 +112,15 @@
       "power": 1
     }
   },
-  "weather": null,
+  "weather": {
+    "temp_c": 9.6,
+    "wind_kmh": 8.0,
+    "wind_deg": 234,
+    "wind_dir": "SW",
+    "gust_kmh": 16.9,
+    "code": 51,
+    "desc": "leichter Niesel"
+  },
   "milestone": {
     "total_km": 1286.4,
     "orden_earned": 22,
@@ -124,10 +132,10 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 58.0,
+    "score": 58.1,
     "tier": "Im Aufbau",
-    "delta_30": -10.0,
-    "delta_90": -10.7,
+    "delta_30": -9.9,
+    "delta_90": -10.6,
     "best": 79.3,
     "subscores": {
       "cap": {
@@ -137,8 +145,8 @@
       },
       "dur": {
         "label": "Ermüdungsresistenz",
-        "score": 97.6,
-        "n": 12
+        "score": 98.0,
+        "n": 11
       },
       "reg": {
         "label": "Regeneration",
@@ -151,7 +159,7 @@
         "n": 10
       }
     },
-    "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-3,5 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
+    "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-4,2 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
   },
   "fuel": {
     "kind": "ENDURANCE",
@@ -360,13 +368,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 25-12 Grundlage Z2 66min",
     "event_id": 173335694,
     "detail": null,
     "date": "2026-12-25",
-    "at": "2026-12-24T23:43:35+00:00",
-    "short_status": "sent",
+    "at": "2026-12-25T09:08:04+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 25-12 Kurz Grundlage Z2 30min"
   }
 }
