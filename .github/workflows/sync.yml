@@ -69,9 +69,14 @@ jobs:
         run: python sync.py
 
       - name: Tagesplan für die PWA bauen (mobile/today.json, route-frei)
+        # Läuft auch, wenn der Sync teilweise scheiterte (z. B. Strava 597 am
+        # 21.–24.12.2026): sync.py meldet das mit Exit 1, die Whoop-Daten sind
+        # trotzdem da — ohne diese Bedingung fielen Tagesplan und Report aus.
+        if: ${{ !cancelled() }}
         run: python build_today.py
 
       - name: Morgen-Report und Wochenrückblick aufs Handy (nur wenn fällig)
+        if: ${{ !cancelled() }}
         # Morgen-Report einmal pro Tag: sobald die heutige Whoop-Recovery da
         # ist, spätestens zur Frist. Wochenrückblick sonntags ab 18 Uhr (der
         # 4-h-Lauf um 20:13 UTC), sonst Montagmorgen nachgeholt. Läuft NACH
@@ -85,6 +90,7 @@ jobs:
         run: python send_report.py --if-due --weekly-if-due --wait
 
       - name: today.json committen (nur bei Änderung)
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

@@ -52,3 +52,13 @@ def test_night_run_can_dispatch_morning_run():
     assert "send_report.py --handoff" in text
     assert "gh workflow run sync.yml" in text
     assert "workflow_dispatch" in text
+
+
+def test_steps_after_sync_survive_a_partial_sync_failure():
+    # Strava 597 (Dez. 2026) ließ sync.py mit Exit 1 enden; ohne !cancelled()
+    # wären Tagesplan, Report und Commit im Morgenlauf ausgefallen.
+    after_sync = _text().split("      - name: Sync\n", 1)[1]
+    blocks = re.split(r"\n      - ", after_sync)[1:]
+    assert len(blocks) >= 5
+    for block in blocks:
+        assert "if: ${{ !cancelled()" in block, block.splitlines()[0]
