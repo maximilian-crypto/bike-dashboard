@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:08:58+00:00",
+  "generated_at": "2026-12-27T11:04:00+00:00",
   "date": "2026-12-27",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -113,11 +113,11 @@
     }
   },
   "weather": {
-    "temp_c": 5.4,
-    "wind_kmh": 16.6,
-    "wind_deg": 231,
+    "temp_c": 6.2,
+    "wind_kmh": 18.8,
+    "wind_deg": 234,
     "wind_dir": "SW",
-    "gust_kmh": 34.6,
+    "gust_kmh": 38.2,
     "code": 2,
     "desc": "teils bewölkt"
   },
@@ -373,7 +373,7 @@
     "event_id": 174057154,
     "detail": null,
     "date": "2026-12-27",
-    "at": "2026-12-27T09:08:57+00:00",
+    "at": "2026-12-27T11:03:59+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 27-12 Kurz Grundlage Z2 30min"
   }
