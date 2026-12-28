@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T20:38:18+00:00",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28T01:39:46+00:00",
+  "date": "2026-12-28",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
@@ -24,7 +24,7 @@
     ],
     "target_distance_km": 21.8,
     "week_hours": 0.0,
-    "target_hours": 1.5,
+    "target_hours": 1.7,
     "tsb": 4.5,
     "power_low": 95,
     "power_high": 128,
@@ -84,17 +84,17 @@
       }
     ],
     "comeback": [
-      27,
+      28,
       0
     ],
     "rationale": [
       "Keine aktuelle Whoop-Recovery — neutrale Annahme.",
-      "Diese Woche bisher 0 / Ziel 92 Last (0 %, ≈ 1.5 h).",
-      "Planwoche 15, Phase „Aufbau“ — noch 9 Wochen bis zum Saisonstart.",
-      "An die Realität angepasst: höchstens 130% deiner besten der letzten drei Wochen — nach einer Pause wird nicht aufgeholt, sondern wieder herangeführt.",
+      "Diese Woche bisher 0 / Ziel 103 Last (0 %, ≈ 1.7 h).",
+      "Planwoche 16, Phase „Aufbau“ — noch 9 Wochen bis zum Saisonstart.",
+      "Entlastungswoche (jede 4.): Ziel auf 65% — Anpassung passiert in der Erholung.",
       "Form (TSB) aktuell +4.",
       "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 27 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Willkommen zurück nach 28 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -108,18 +108,16 @@
     "ftp": 170,
     "target_zone": 2,
     "method": "Karvonen/HRR",
-    "load_sources": {
-      "power": 1
-    }
+    "load_sources": {}
   },
   "weather": {
-    "temp_c": 5.9,
-    "wind_kmh": 21.2,
-    "wind_deg": 220,
+    "temp_c": 6.7,
+    "wind_kmh": 23.7,
+    "wind_deg": 237,
     "wind_dir": "SW",
-    "gust_kmh": 43.2,
-    "code": 3,
-    "desc": "bedeckt"
+    "gust_kmh": 48.2,
+    "code": 53,
+    "desc": "Niesel"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -132,16 +130,16 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 57.5,
+    "score": 56.6,
     "tier": "Im Aufbau",
-    "delta_30": -10.5,
-    "delta_90": -15.5,
+    "delta_30": -11.4,
+    "delta_90": -16.4,
     "best": 79.3,
     "subscores": {
       "cap": {
         "label": "Kapazität",
-        "score": 25.0,
-        "n": 3
+        "score": 23.5,
+        "n": 2
       },
       "dur": {
         "label": "Ermüdungsresistenz",
@@ -151,11 +149,11 @@
       "reg": {
         "label": "Regeneration",
         "score": 71.0,
-        "n": 30
+        "n": 29
       },
       "kon": {
         "label": "Konsistenz",
-        "score": 37.5,
+        "score": 34.6,
         "n": 9
       }
     },
@@ -368,13 +366,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 27-12 Grundlage Z2 66min",
-    "event_id": 174057154,
+    "status": "sent",
+    "name": "Bikedash 28-12 Grundlage Z2 66min",
+    "event_id": 174615077,
     "detail": null,
-    "date": "2026-12-27",
-    "at": "2026-12-27T20:38:17+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 27-12 Kurz Grundlage Z2 30min"
+    "date": "2026-12-28",
+    "at": "2026-12-28T01:39:45+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 28-12 Kurz Grundlage Z2 30min"
   }
 }
