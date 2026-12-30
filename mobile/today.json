@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:12:21+00:00",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T03:13:35+00:00",
+  "date": "2026-12-30",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
@@ -84,7 +84,7 @@
       }
     ],
     "comeback": [
-      29,
+      30,
       0
     ],
     "rationale": [
@@ -94,7 +94,7 @@
       "Entlastungswoche (jede 4.): Ziel auf 65% — Anpassung passiert in der Erholung.",
       "Form (TSB) aktuell +4.",
       "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 29 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Willkommen zurück nach 30 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -111,11 +111,11 @@
     "load_sources": {}
   },
   "weather": {
-    "temp_c": 6.7,
-    "wind_kmh": 21.7,
-    "wind_deg": 223,
+    "temp_c": 8.3,
+    "wind_kmh": 23.5,
+    "wind_deg": 221,
     "wind_dir": "SW",
-    "gust_kmh": 45.0,
+    "gust_kmh": 46.8,
     "code": 3,
     "desc": "bedeckt"
   },
@@ -132,7 +132,7 @@
   "fitness": {
     "score": 57.0,
     "tier": "Im Aufbau",
-    "delta_30": -11.0,
+    "delta_30": -13.1,
     "delta_90": -16.0,
     "best": 79.3,
     "subscores": {
@@ -143,13 +143,13 @@
       },
       "dur": {
         "label": "Ermüdungsresistenz",
-        "score": 98.1,
-        "n": 10
+        "score": 98.0,
+        "n": 9
       },
       "reg": {
         "label": "Regeneration",
         "score": 71.0,
-        "n": 28
+        "n": 27
       },
       "kon": {
         "label": "Konsistenz",
@@ -157,7 +157,7 @@
         "n": 9
       }
     },
-    "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-4,4 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
+    "highlight": "🫀 Dein Puls driftet in der zweiten Fahrthälfte nur **-4,2 %** vom Tempo weg — das ist der Bereich, in dem lange Fahrten aufhören, teuer zu werden."
   },
   "fuel": {
     "kind": "ENDURANCE",
@@ -366,13 +366,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 29-12 Grundlage Z2 66min",
-    "event_id": 175143505,
+    "status": "sent",
+    "name": "Bikedash 30-12 Grundlage Z2 66min",
+    "event_id": 175669367,
     "detail": null,
-    "date": "2026-12-29",
-    "at": "2026-12-29T22:12:20+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 29-12 Kurz Grundlage Z2 30min"
+    "date": "2026-12-30",
+    "at": "2026-12-30T03:13:34+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 30-12 Kurz Grundlage Z2 30min"
   }
 }
