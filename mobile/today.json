@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T22:02:22+00:00",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T03:03:43+00:00",
+  "date": "2026-12-31",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
@@ -84,7 +84,7 @@
       }
     ],
     "comeback": [
-      30,
+      31,
       0
     ],
     "rationale": [
@@ -94,7 +94,7 @@
       "Entlastungswoche (jede 4.): Ziel auf 65% — Anpassung passiert in der Erholung.",
       "Form (TSB) aktuell +4.",
       "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 30 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Willkommen zurück nach 31 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -111,13 +111,13 @@
     "load_sources": {}
   },
   "weather": {
-    "temp_c": 6.9,
-    "wind_kmh": 11.1,
-    "wind_deg": 205,
+    "temp_c": 6.3,
+    "wind_kmh": 12.5,
+    "wind_deg": 219,
     "wind_dir": "SW",
-    "gust_kmh": 25.6,
-    "code": 61,
-    "desc": "leichter Regen"
+    "gust_kmh": 26.6,
+    "code": 3,
+    "desc": "bedeckt"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -149,7 +149,7 @@
       "reg": {
         "label": "Regeneration",
         "score": 71.0,
-        "n": 27
+        "n": 26
       },
       "kon": {
         "label": "Konsistenz",
@@ -366,13 +366,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 30-12 Grundlage Z2 66min",
-    "event_id": 175669367,
+    "status": "sent",
+    "name": "Bikedash 31-12 Grundlage Z2 66min",
+    "event_id": 176122680,
     "detail": null,
-    "date": "2026-12-30",
-    "at": "2026-12-30T22:02:21+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 30-12 Kurz Grundlage Z2 30min"
+    "date": "2026-12-31",
+    "at": "2026-12-31T03:03:41+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 31-12 Kurz Grundlage Z2 30min"
   }
 }
