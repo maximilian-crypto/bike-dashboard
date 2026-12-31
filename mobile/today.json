@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:03:43+00:00",
+  "generated_at": "2026-12-31T09:06:13+00:00",
   "date": "2026-12-31",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -111,13 +111,13 @@
     "load_sources": {}
   },
   "weather": {
-    "temp_c": 6.3,
-    "wind_kmh": 12.5,
-    "wind_deg": 219,
+    "temp_c": 6.0,
+    "wind_kmh": 17.4,
+    "wind_deg": 207,
     "wind_dir": "SW",
-    "gust_kmh": 26.6,
-    "code": 3,
-    "desc": "bedeckt"
+    "gust_kmh": 35.3,
+    "code": 61,
+    "desc": "leichter Regen"
   },
   "milestone": {
     "total_km": 1286.4,
@@ -366,13 +366,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "sent",
+    "status": "unchanged",
     "name": "Bikedash 31-12 Grundlage Z2 66min",
     "event_id": 176122680,
     "detail": null,
     "date": "2026-12-31",
-    "at": "2026-12-31T03:03:41+00:00",
-    "short_status": "sent",
+    "at": "2026-12-31T09:06:12+00:00",
+    "short_status": "unchanged",
     "short_name": "Bikedash 31-12 Kurz Grundlage Z2 30min"
   }
 }
