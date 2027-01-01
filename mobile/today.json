@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:05:56+00:00",
+  "generated_at": "2027-01-01T12:34:35+00:00",
   "date": "2027-01-01",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -111,11 +111,11 @@
     "load_sources": {}
   },
   "weather": {
-    "temp_c": 4.1,
-    "wind_kmh": 17.9,
-    "wind_deg": 220,
+    "temp_c": 5.0,
+    "wind_kmh": 17.6,
+    "wind_deg": 203,
     "wind_dir": "SW",
-    "gust_kmh": 40.3,
+    "gust_kmh": 36.0,
     "code": 3,
     "desc": "bedeckt"
   },
@@ -371,7 +371,7 @@
     "event_id": 176476349,
     "detail": null,
     "date": "2027-01-01",
-    "at": "2027-01-01T09:05:56+00:00",
+    "at": "2027-01-01T12:34:34+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 01-01 Kurz Grundlage Z2 30min"
   }
