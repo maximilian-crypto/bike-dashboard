@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:34:35+00:00",
+  "generated_at": "2027-01-01T12:43:06+00:00",
   "date": "2027-01-01",
   "recommendation": {
     "kind": "ENDURANCE",
@@ -110,15 +110,7 @@
     "method": "Karvonen/HRR",
     "load_sources": {}
   },
-  "weather": {
-    "temp_c": 5.0,
-    "wind_kmh": 17.6,
-    "wind_deg": 203,
-    "wind_dir": "SW",
-    "gust_kmh": 36.0,
-    "code": 3,
-    "desc": "bedeckt"
-  },
+  "weather": null,
   "milestone": {
     "total_km": 1286.4,
     "orden_earned": 22,
@@ -371,7 +363,7 @@
     "event_id": 176476349,
     "detail": null,
     "date": "2027-01-01",
-    "at": "2027-01-01T12:34:34+00:00",
+    "at": "2027-01-01T12:43:06+00:00",
     "short_status": "unchanged",
     "short_name": "Bikedash 01-01 Kurz Grundlage Z2 30min"
   }
