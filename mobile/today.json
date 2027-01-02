@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T22:13:46+00:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T03:14:48+00:00",
+  "date": "2027-01-02",
   "recommendation": {
     "kind": "ENDURANCE",
     "title": "Grundlagenausdauer (Z2)",
@@ -84,7 +84,7 @@
       }
     ],
     "comeback": [
-      32,
+      33,
       0
     ],
     "rationale": [
@@ -94,7 +94,7 @@
       "Entlastungswoche (jede 4.): Ziel auf 65% — Anpassung passiert in der Erholung.",
       "Form (TSB) aktuell +4.",
       "Ohne Erholungsdaten konservativ: ruhige Grundlage (Z2).",
-      "Willkommen zurück nach 32 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
+      "Willkommen zurück nach 33 Tagen Pause! Fahrt 1 von 2 zum Reinkommen: locker und etwas kürzer, danach geht es normal weiter."
     ],
     "guard_level": "ok",
     "warnings": [],
@@ -111,11 +111,11 @@
     "load_sources": {}
   },
   "weather": {
-    "temp_c": 2.1,
-    "wind_kmh": 17.4,
-    "wind_deg": 50,
-    "wind_dir": "NO",
-    "gust_kmh": 35.6,
+    "temp_c": 2.3,
+    "wind_kmh": 17.0,
+    "wind_deg": 339,
+    "wind_dir": "N",
+    "gust_kmh": 34.2,
     "code": 61,
     "desc": "leichter Regen"
   },
@@ -130,10 +130,10 @@
     "next_km": 1295.0
   },
   "fitness": {
-    "score": 56.1,
+    "score": 55.9,
     "tier": "Im Aufbau",
-    "delta_30": -14.0,
-    "delta_90": -16.9,
+    "delta_30": -14.2,
+    "delta_90": -17.1,
     "best": 79.3,
     "subscores": {
       "cap": {
@@ -148,8 +148,8 @@
       },
       "reg": {
         "label": "Regeneration",
-        "score": 71.0,
-        "n": 25
+        "score": 70.0,
+        "n": 24
       },
       "kon": {
         "label": "Konsistenz",
@@ -366,13 +366,13 @@
     "fluid_text": "💧 ca. 0,3 l trinken (550 ml/h), auf der Rolle eher mehr"
   },
   "zwift": {
-    "status": "unchanged",
-    "name": "Bikedash 01-01 Grundlage Z2 66min",
-    "event_id": 176476349,
+    "status": "sent",
+    "name": "Bikedash 02-01 Grundlage Z2 66min",
+    "event_id": 176899787,
     "detail": null,
-    "date": "2027-01-01",
-    "at": "2027-01-01T22:13:46+00:00",
-    "short_status": "unchanged",
-    "short_name": "Bikedash 01-01 Kurz Grundlage Z2 30min"
+    "date": "2027-01-02",
+    "at": "2027-01-02T03:14:47+00:00",
+    "short_status": "sent",
+    "short_name": "Bikedash 02-01 Kurz Grundlage Z2 30min"
   }
 }
